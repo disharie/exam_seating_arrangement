@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Examination Seating Arrangement</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Examination Seating Arrangement</h1>
+
+    <div class="form">
+      <label>Number of Rows:</label>
+      <input type="number" id="rows" placeholder="e.g. 5" />
+
+      <label>Number of Columns:</label>
+      <input type="number" id="cols" placeholder="e.g. 6" />
+
+      <label>Starting Roll Number:</label>
+      <input type="number" id="startRoll" placeholder="e.g. 101" />
+
+      <button onclick="generateSeating()">Generate Arrangement</button>
+    </div>
+
+    <div id="seatingArea"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
